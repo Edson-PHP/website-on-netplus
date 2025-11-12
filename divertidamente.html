@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divertidamente</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <header role="banner">
+        <div class="logo">
+            <img src="assets/images/logo.png" width="200" alt="Logotipo CineStream - Filmes e Séries" />
+        </div>
+    </header>
+
+    <div class="bar" aria-label="Cabeçalho do site">
+        <h1>Divertidamente</h1>
+    </div>
+
+    <main class="content">
+
+        <nav class="sidebar" role="navigation" aria-label="Menu lateral">
+            <h2>Filmes</h2>
+            <ul>
+                <li><a href="index.html">Toy Story</a></li>
+                <li><a href="reileao.html">O Rei Leão</a></li>
+                <li><a href="carros.html">Carros</a></li>
+                <li><a href="divertidamente.html" aria-current="page">Divertidamente</a></li>
+            </ul>
+        </nav>
+
+        <article class="main" role="main">
+            <section aria-labelledby="descricao-filme">
+                <h2 id="descricao-filme">Sinopse</h2>
+                <p>
+                    <strong>Divertidamente</strong> mergulha na mente da jovem Riley, mostrando suas emoções — Alegria,
+                    Tristeza, Medo, Raiva e Nojinho —
+                    que lutam para manter o equilíbrio emocional quando ela se muda para uma nova cidade.
+                </p>
+            </section>
+
+            <section aria-labelledby="video-trailer">
+                <h2 id="video-trailer">🎬 Trailer Oficial</h2>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/yAZxx8t9zig"
+                    title="Trailer oficial do filme Divertidamente" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen aria-describedby="descricao-video">
+                </iframe>
+                <p id="descricao-video">
+                    Trailer do filme <em>Divertidamente</em>, vencedor do Oscar de Melhor Animação em 2016.
+                </p>
+            </section>
+
+            <section aria-labelledby="tabela-info">
+                <h2 id="tabela-info">Ficha Técnica</h2>
+                <table>
+                    <caption>Informações principais sobre o filme Divertidamente</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Atributo</th>
+                            <th scope="col">Descrição</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Duração</td>
+                            <td>1h 35min</td>
+                        </tr>
+                        <tr>
+                            <td>Gênero</td>
+                            <td>Animação / Aventura / Família</td>
+                        </tr>
+                        <tr>
+                            <td>Diretor</td>
+                            <td>Pete Docter</td>
+                        </tr>
+                        <tr>
+                            <td>Ano</td>
+                            <td>2015</td>
+                        </tr>
+                        <tr>
+                            <td>Classificação</td>
+                            <td>Livre</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </article>
+
+        <aside class="anchors" aria-label="Navegação por seções">
+            <h2>Neste Artigo</h2>
+            <ul>
+                <li><a href="#descricao-filme">Sinopse</a></li>
+                <li><a href="#video-trailer">Trailer</a></li>
+                <li><a href="#tabela-info">Ficha Técnica</a></li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <p>&copy; <span id="ano-atual"></span> On-NetPlus — Todos os direitos reservados.</p>
+        <nav aria-label="Rodapé">
+            <ul>
+                <li><a href="index.html">Voltar ao Início</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="assets/js/script.js" defer></script>
+</body>
+
+</html>
